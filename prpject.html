@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Complete Notes & Programs</title>
+
+<style>
+
+/* ===============================
+   TYPES OF CSS (EXAMPLES)
+================================ */
+
+/* Inline CSS – used in HTML tag */
+
+/* Internal CSS */
+p {
+    color: blue;
+    font-size: 18px;
+}
+
+/* ===============================
+   CSS SELECTORS
+================================ */
+
+#para1 {
+    color: blue;
+}
+
+.myclass {
+    color: green;
+}
+
+h1, h2, p {
+    color: purple;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* ===============================
+   COLORS, BACKGROUND & BORDER
+================================ */
+
+.color-demo {
+    color: red;
+    background-color: yellow;
+}
+
+body {
+    background-color: lightblue;
+    background-image: url("bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.border-demo {
+    border: 2px solid black;
+}
+
+/* ===============================
+   TEXT & FONT PROPERTIES
+================================ */
+
+.text-demo {
+    color: blue;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    line-height: 30px;
+    font-family: Arial;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* ===============================
+   BOX MODEL
+================================ */
+
+.box-model {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 10px;
+}
+
+/* ===============================
+   DISPLAY, VISIBILITY, OVERFLOW
+================================ */
+
+span {
+    display: block;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.overflow-demo {
+    width: 100px;
+    height: 50px;
+    overflow: scroll;
+    border: 1px solid black;
+}
+
+/* ===============================
+   POSITION & Z-INDEX
+================================ */
+
+.position-demo {
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+.zindex-demo {
+    position: absolute;
+    z-index: 2;
+}
+
+/* ===============================
+   FLOAT & CLEAR
+================================ */
+
+img {
+    float: left;
+}
+
+.clear-demo {
+    clear: both;
+}
+
+/* ===============================
+   LISTS & TABLES
+================================ */
+
+ul {
+    list-style-type: square;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* ===============================
+   LINKS & PSEUDO CLASSES
+================================ */
+
+a:link { color: blue; }
+a:visited { color: purple; }
+a:hover { color: red; }
+a:active { color: green; }
+
+/* ===============================
+   CSS3 FEATURES
+================================ */
+
+.rounded-box {
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px gray;
+    text-align: center;
+    line-height: 100px;
+}
+
+h1 {
+    text-shadow: 2px 2px 5px red;
+}
+
+.transform-box {
+    width: 150px;
+    height: 150px;
+    background-color: lightgreen;
+    margin: 50px;
+    transform: rotate(30deg) scale(1.1);
+    text-align: center;
+    line-height: 150px;
+}
+
+.transition-box {
+    width: 150px;
+    height: 100px;
+    background-color: orange;
+    transition: width 2s;
+    text-align: center;
+    line-height: 100px;
+}
+
+.transition-box:hover {
+    width: 300px;
+}
+
+/* ===============================
+   CSS ANIMATION
+================================ */
+
+.animation-box {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation: move 3s infinite;
+}
+
+@keyframes move {
+    from { transform: translateX(0px); }
+    to { transform: translateX(200px); }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Inline CSS Example -->
+<p style="color:red; font-size:20px;">This is Inline CSS</p>
+
+<p id="para1">ID Selector Example</p>
+<p class="myclass">Class Selector Example</p>
+
+<div class="color-demo">Color & Background</div>
+
+<div class="border-demo">Border Example</div>
+
+<p class="text-demo">Text and Font Properties</p>
+
+<div class="box-model">Box Model Example</div>
+
+<span>Display Block Example</span>
+
+<p class="hidden">Visibility Hidden</p>
+
+<div class="overflow-demo">
+This is overflow content This is overflow content
+</div>
+
+<img src="image.jpg" width="100" height="100">
+<p class="clear-demo">Clear Float Example</p>
+
+<ul>
+<li>Item 1</li>
+<li>Item 2</li>
+</ul>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Age</th>
+</tr>
+<tr>
+<td>A</td>
+<td>20</td>
+</tr>
+</table>
+
+<a href="#">Link Example</a>
+
+<hr>
+
+<!-- PROGRAM 1 -->
+<div class="rounded-box">Rounded Box</div>
+
+<hr>
+
+<!-- PROGRAM 2 -->
+<h1>CSS3 Shadow Text</h1>
+
+<hr>
+
+<!-- PROGRAM 3 -->
+<div class="transform-box">Transform Box</div>
+
+<hr>
+
+<!-- PROGRAM 4 -->
+<div class="transition-box">Hover Me</div>
+
+<hr>
+
+<!-- PROGRAM 5 -->
+<div class="animation-box"></div>
+
+</body>
+</html>
